@@ -1,0 +1,14 @@
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\c_sharp_todo_list.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\c_sharp_todo_list.AssemblyInfoInputs.cache
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\c_sharp_todo_list.AssemblyInfo.cs
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\c_sharp_todo_list.csproj.CoreCompileInputs.cache
+C:\Users\mmedu\Documents\c_sharp_todo_list\bin\Debug\net10.0\c_sharp_todo_list.exe
+C:\Users\mmedu\Documents\c_sharp_todo_list\bin\Debug\net10.0\c_sharp_todo_list.deps.json
+C:\Users\mmedu\Documents\c_sharp_todo_list\bin\Debug\net10.0\c_sharp_todo_list.runtimeconfig.json
+C:\Users\mmedu\Documents\c_sharp_todo_list\bin\Debug\net10.0\c_sharp_todo_list.dll
+C:\Users\mmedu\Documents\c_sharp_todo_list\bin\Debug\net10.0\c_sharp_todo_list.pdb
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\c_sharp_todo_list.dll
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\refint\c_sharp_todo_list.dll
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\c_sharp_todo_list.pdb
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\c_sharp_todo_list.genruntimeconfig.cache
+C:\Users\mmedu\Documents\c_sharp_todo_list\obj\Debug\net10.0\ref\c_sharp_todo_list.dll
